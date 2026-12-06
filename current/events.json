@@ -1,169 +1,7 @@
 [
   {
-    "event_id": "evt_1311304aff4dba7fe5d24cd475c8c4ac",
-    "name": "ТЕСТ: расширенное мероприятие 046",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Информатика",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_07c27e46051a1e0cb358a859eac1c246",
-    "name": "ТЕСТ: расширенное мероприятие 033",
-    "date": null,
-    "level": "Международный",
-    "direction": "Гуманитарный",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_fc3ac58c8b85a358a782b47e5c2188cb",
-    "name": "ТЕСТ: расширенное мероприятие 014",
-    "date": null,
-    "level": "Другое",
-    "direction": null,
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_eac29d849e796c563873bba369a0bd9c",
-    "name": "ТЕСТ: расширенное мероприятие 041",
-    "date": null,
-    "level": "Сетевой",
-    "direction": "Химия",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_4e1da2a6a0944c76e475b926db005e10",
-    "name": "ТЕСТ: расширенное мероприятие 030",
-    "date": null,
-    "level": "Муниципальный",
-    "direction": "Без предмета",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 2,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_824cae01bae6595603037e9a2d81fd70",
-    "name": "ТЕСТ: расширенное мероприятие 004",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Физика",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_8e9b11a5969df296fa3b1d7ab6632398",
-    "name": "ТЕСТ: расширенное мероприятие 047",
-    "date": null,
-    "level": "Международный",
-    "direction": "Искусство",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_f9e572f77c71884996741b04f27cf0b0",
-    "name": "ТЕСТ: расширенное мероприятие 023",
-    "date": null,
-    "level": "Область",
-    "direction": "Химия",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_0e84ead5875f89cc75f4982f39c86d62",
-    "name": "ТЕСТ: расширенное мероприятие 027",
-    "date": null,
-    "level": "Сетевой",
-    "direction": "Английский язык",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_509240ba7c59e08ab1a5404a83da6605",
-    "name": "ТЕСТ: расширенное мероприятие 050",
+    "event_id": "evt_d140cc8555910d0d7d4b2c30cb123a64",
+    "name": "Межрегиональный Чемпионат \" Профессионалы\"",
     "date": null,
     "level": "Межрегиональный",
     "direction": "Технический",
@@ -172,259 +10,79 @@
     "results": {
       "Победитель": 0,
       "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_09fba0d230ea81fcde4db7fd357f5ad9",
-    "name": "ТЕСТ: расширенное мероприятие 036",
-    "date": null,
-    "level": "Межрегиональный",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_349f8d810b0ffddeae369e4f834cee15",
-    "name": "ТЕСТ: расширенное мероприятие 040",
-    "date": null,
-    "level": "Федеральный",
-    "direction": "Физика",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
       "Участник": 0,
-      "Лауреат": 1,
+      "Лауреат": 0,
       "Финалист": 0,
-      "Другое": 0
+      "Другое": 1
     },
     "results_updated_at": null
   },
   {
-    "event_id": "evt_bf98fe68c112abde14b656e75e5b7032",
-    "name": "ТЕСТ: расширенное мероприятие 010",
+    "event_id": "evt_0125636b30d0869225a751fc7c1f0745",
+    "name": "Городской конкурс проектов обучающихся 5-8-х классов",
     "date": null,
     "level": "Город",
-    "direction": "Информатика",
-    "participants_count": 1,
+    "direction": "Гуманитарный",
+    "participants_count": 3,
     "it-cube_participants_count": 0,
     "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_4ef8ced285726e6cad3c094adfe12203",
-    "name": "ТЕСТ: расширенное мероприятие 019",
-    "date": null,
-    "level": "Международный",
-    "direction": "Математика",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_ffb1d4dec4f30731e96b1bd69f776580",
-    "name": "ТЕСТ: расширенное мероприятие 013",
-    "date": null,
-    "level": "Сетевой",
-    "direction": "Межпредметный",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
+      "Победитель": 2,
       "Призер": 0,
       "Участник": 0,
       "Лауреат": 0,
       "Финалист": 0,
-      "Другое": 0
+      "Другое": 1
     },
     "results_updated_at": null
   },
   {
-    "event_id": "evt_e46b7ded19e3beb8c7bb3ccdeb5cfb34",
-    "name": "ТЕСТ: расширенное мероприятие 017",
+    "event_id": "evt_5061118f3fd286c9cff0b2db51ce104e",
+    "name": "ОТКРЫТЫЕ ГОРОДСКИЕ СОРЕВНОВАНИЯ ПО РОБОТОТЕХНИКЕ «ИНЖЕНЕРЫ БУДУЩЕГО. БИТВА РОБОТОВ»",
     "date": null,
     "level": "Региональный",
-    "direction": "Окружающий мир",
-    "participants_count": 1,
+    "direction": "Технический",
+    "participants_count": 2,
     "it-cube_participants_count": 0,
     "results": {
       "Победитель": 0,
-      "Призер": 1,
+      "Призер": 0,
       "Участник": 0,
       "Лауреат": 0,
       "Финалист": 0,
-      "Другое": 0
+      "Другое": 2
     },
     "results_updated_at": null
   },
   {
-    "event_id": "evt_92d84ed4d332286304d15147630084da",
-    "name": "ТЕСТ: расширенное мероприятие 037",
+    "event_id": "evt_ab502803678ab0b972e47c1a0193bb5b",
+    "name": "Праздник-конкурс, посвящённый 130-тилетию С.А. Есенина. Гимназия№ 1.",
     "date": null,
-    "level": "Область",
-    "direction": "Математика",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_a9bec2f0b45ecb652853e476c9cbc595",
-    "name": "ТЕСТ: хакатон Гамма",
-    "date": "2026-10",
-    "level": "Другое",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_69244a7b5aab298a0c3040b957ba0df2",
-    "name": "ТЕСТ: расширенное мероприятие 035",
-    "date": "2026-11",
-    "level": "Всесибирский",
-    "direction": null,
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_37a1160f0049181a585fbce7f8b1fb77",
-    "name": "ТЕСТ: расширенное мероприятие 034",
-    "date": "2026-11",
-    "level": "Национальный",
-    "direction": "Социально-гуманитарный",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_b4618c97d69f73e42e38f7f96200043b",
-    "name": "ТЕСТ: расширенное мероприятие 046",
-    "date": "2026-11",
     "level": "Всероссийский",
-    "direction": "Информатика",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_498b77d33cf6bec8305d4a8b943aacb5",
-    "name": "ТЕСТ: расширенное мероприятие 043",
-    "date": "2026-11",
-    "level": "Школьный",
-    "direction": "История",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_118aabd4466d1ab46a076d4c10633178",
-    "name": "ТЕСТ: расширенное мероприятие 026",
-    "date": "2026-11",
-    "level": "Федеральный",
-    "direction": "Обществознание",
+    "direction": "Другое",
     "participants_count": 2,
     "it-cube_participants_count": 0,
     "results": {
       "Победитель": 0,
       "Призер": 0,
-      "Участник": 1,
+      "Участник": 0,
       "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
+      "Финалист": 0,
+      "Другое": 2
     },
     "results_updated_at": null
   },
   {
-    "event_id": "evt_6dda2d6a196046d07c7bd52ccb42f05a",
-    "name": "ТЕСТ: расширенное мероприятие 007",
-    "date": "2026-11",
-    "level": "Всесибирский",
-    "direction": null,
-    "participants_count": 2,
+    "event_id": "evt_cd241061bca8d1d8fa933bcad21d0387",
+    "name": "Университетская олимпиада школьников \"Бельчонок\" по математике",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Технический",
+    "participants_count": 1,
     "it-cube_participants_count": 0,
     "results": {
       "Победитель": 0,
       "Призер": 1,
-      "Участник": 1,
+      "Участник": 0,
       "Лауреат": 0,
       "Финалист": 0,
       "Другое": 0
@@ -432,17 +90,71 @@
     "results_updated_at": null
   },
   {
-    "event_id": "evt_20a5509959b3da3739ea4a6fe97e3be1",
-    "name": "ТЕСТ: расширенное мероприятие 033",
-    "date": "2026-11",
-    "level": "Международный",
-    "direction": "Гуманитарный",
+    "event_id": "evt_2193c2e5b0e3afe8d6670e68ac35f3cc",
+    "name": "Всероссийский экологический диктант",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Другое",
     "participants_count": 2,
     "it-cube_participants_count": 0,
     "results": {
-      "Победитель": 1,
+      "Победитель": 0,
       "Призер": 0,
-      "Участник": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_ff2930834f5eae8e16baea5aacc073a5",
+    "name": "Всероссийская акция «Школа. Новый год»",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_a55c4e776eba37c973427c4c58f3396d",
+    "name": "Международные молодежные робототехнические соревнования «Кубок РТК»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_3c19a37e422b6ea779363ddea5be94d7",
+    "name": "Всесибирская олимпиада школьников математика",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 2,
+      "Участник": 0,
       "Лауреат": 0,
       "Финалист": 0,
       "Другое": 0
@@ -450,789 +162,33 @@
     "results_updated_at": null
   },
   {
-    "event_id": "evt_34153af10dbf53c02c9aee85e01687ef",
-    "name": "ТЕСТ: расширенное мероприятие 015",
-    "date": "2026-11",
+    "event_id": "evt_587fc6d6fccfca4b8245bc3c1ea55f03",
+    "name": "Городской литературно-краеведческий конкурс «Читая сибирскую литературу»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_fdfd7ee1193f7e568fc5fba887d6626f",
+    "name": "Международный конкурс чтецов \"Живая классика\"",
+    "date": null,
     "level": "Школьный",
     "direction": "Гуманитарный",
     "participants_count": 3,
     "it-cube_participants_count": 0,
     "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_cdb9d805e74548be3a8fb9fffc391fe1",
-    "name": "ТЕСТ: расширенное мероприятие 042",
-    "date": "2026-11",
-    "level": "Другое",
-    "direction": null,
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_4d870b72d12cb89a8e12a3de432bb2eb",
-    "name": "ТЕСТ: расширенное мероприятие 039",
-    "date": "2026-11",
-    "level": "Район",
-    "direction": "Литература",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
       "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_9208f564895d27aa5bcf6e12c0d0a726",
-    "name": "ТЕСТ: расширенное мероприятие 024",
-    "date": "2026-11",
-    "level": "Город",
-    "direction": "Биология",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_906ffe7605940e8cf3a9bbaf96f08099",
-    "name": "ТЕСТ: расширенное мероприятие 014",
-    "date": "2026-11",
-    "level": "Другое",
-    "direction": null,
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_6442892f730df6a8c848185c4a9c7584",
-    "name": "ТЕСТ: расширенное мероприятие 041",
-    "date": "2026-11",
-    "level": "Сетевой",
-    "direction": "Химия",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_c82827205c2ee075f7aff469fbd15999",
-    "name": "ТЕСТ: расширенное мероприятие 006",
-    "date": "2026-11",
-    "level": "Национальный",
-    "direction": "Биология",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_312609ec367c15cea64338ca8f3e3986",
-    "name": "ТЕСТ: расширенное мероприятие 048",
-    "date": "2026-11",
-    "level": "Национальный",
-    "direction": "Без предмета",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_362b89368108ee89c84f27426a2fb280",
-    "name": "ТЕСТ: расширенное мероприятие 032",
-    "date": "2026-11",
-    "level": "Всероссийский",
-    "direction": "Технический",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_1463c9c6182a46e771d31f686a6b3091",
-    "name": "ТЕСТ: расширенное мероприятие 049",
-    "date": "2026-11",
-    "level": "Всесибирский",
-    "direction": null,
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_2d690a33a792237ca925caf90d97dc00",
-    "name": "ТЕСТ: расширенное мероприятие 003",
-    "date": "2026-11",
-    "level": "Региональный",
-    "direction": "Литература",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_942226c376dc910332244a71239209d1",
-    "name": "ТЕСТ: расширенное мероприятие 030",
-    "date": "2026-11",
-    "level": "Муниципальный",
-    "direction": "Без предмета",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_b60462c284137a6867715859c7663d22",
-    "name": "ТЕСТ: расширенное мероприятие 016",
-    "date": "2026-11",
-    "level": "Муниципальный",
-    "direction": "Социально-гуманитарный",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_3238e1d9cb6cd909166454aee4721d8d",
-    "name": "ТЕСТ: расширенное мероприятие 004",
-    "date": "2026-11",
-    "level": "Всероссийский",
-    "direction": "Физика",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_0e4bbaf3b39cc788fcb28009ad5055ee",
-    "name": "ТЕСТ: расширенное мероприятие 047",
-    "date": "2026-11",
-    "level": "Международный",
-    "direction": "Искусство",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_3d12ed16b614dc725b2ac265e0b04479",
-    "name": "ТЕСТ: расширенное мероприятие 023",
-    "date": "2026-11",
-    "level": "Область",
-    "direction": "Химия",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_c70e837989628c267f830be39d5d866d",
-    "name": "ТЕСТ: расширенное мероприятие 027",
-    "date": "2026-11",
-    "level": "Сетевой",
-    "direction": "Английский язык",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_d956cc6cb1b18d1507eb8267875a05ba",
-    "name": "ТЕСТ: расширенное мероприятие 044",
-    "date": "2026-11",
-    "level": "Муниципальный",
-    "direction": "Обществознание",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_5b49a59c22e667ddf658e3093a95b6d9",
-    "name": "ТЕСТ: расширенное мероприятие 012",
-    "date": "2026-11",
-    "level": "Федеральный",
-    "direction": "Без предмета",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_ff9e27c847cead47b68a7edc843cb3ac",
-    "name": "ТЕСТ: расширенное мероприятие 050",
-    "date": "2026-11",
-    "level": "Межрегиональный",
-    "direction": "Технический",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_6b0dda32f500aa0e9f5d1c729af61694",
-    "name": "ТЕСТ: расширенное мероприятие 036",
-    "date": "2026-11",
-    "level": "Межрегиональный",
-    "direction": "Другое",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_1291fdb937c9cea32db21b4a3c8f4dc9",
-    "name": "ТЕСТ: расширенное мероприятие 025",
-    "date": "2026-11",
-    "level": "Район",
-    "direction": "История",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_d2ca9d9c9eec98b74a52797268d66294",
-    "name": "ТЕСТ: расширенное мероприятие 029",
-    "date": "2026-11",
-    "level": "Школьный",
-    "direction": "Искусство",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_cc8a5ca9640428d21640088717917a58",
-    "name": "ТЕСТ: расширенное мероприятие 011",
-    "date": "2026-11",
-    "level": "Район",
-    "direction": "Искусство",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_ccf1e1011ec64a706375ea0316251b63",
-    "name": "ТЕСТ: расширенное мероприятие 038",
-    "date": "2026-11",
-    "level": "Город",
-    "direction": "Русский язык",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_eace4e9bec029e55e3600c88bb0c5ffd",
-    "name": "ТЕСТ: расширенное мероприятие 008",
-    "date": "2026-11",
-    "level": "Межрегиональный",
-    "direction": "Обществознание",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_555bdc91f7125be2269e83e8c925ed7b",
-    "name": "ТЕСТ: расширенное мероприятие 040",
-    "date": "2026-11",
-    "level": "Федеральный",
-    "direction": "Физика",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_9b34b2474cf1a0c2a988f15efb97132c",
-    "name": "ТЕСТ: расширенное мероприятие 010",
-    "date": "2026-11",
-    "level": "Город",
-    "direction": "Информатика",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_8872cfc99c7171b8c1605f2c86b75dcf",
-    "name": "ТЕСТ: расширенное мероприятие 021",
-    "date": "2026-11",
-    "level": "Всесибирский",
-    "direction": null,
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_19df910a6d468e3b36b9b5c8d8b2f8ef",
-    "name": "ТЕСТ: расширенное мероприятие 005",
-    "date": "2026-11",
-    "level": "Международный",
-    "direction": "Химия",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_17c3b3243ca3d5e5cb419bcdec2f581c",
-    "name": "ТЕСТ: расширенное мероприятие 028",
-    "date": "2026-11",
-    "level": "Другое",
-    "direction": null,
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_1817c17a557eb3fbbccfa8e56f72525c",
-    "name": "ТЕСТ: расширенное мероприятие 031",
-    "date": "2026-11",
-    "level": "Региональный",
-    "direction": "Межпредметный",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_3a2436c624d615dc10e084da5d4d0566",
-    "name": "ТЕСТ: расширенное мероприятие 019",
-    "date": "2026-11",
-    "level": "Международный",
-    "direction": "Математика",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_d168e52d9c4328967b92779894d50ad5",
-    "name": "ТЕСТ: расширенное мероприятие 002",
-    "date": "2026-11",
-    "level": "Муниципальный",
-    "direction": "Русский язык",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_ed7c9898e64d6aa8f974bc0adc3e6350",
-    "name": "ТЕСТ: расширенное мероприятие 009",
-    "date": "2026-11",
-    "level": "Область",
-    "direction": "Английский язык",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_06287d29bf9899cb4db92aec12b4d9c8",
-    "name": "ТЕСТ: расширенное мероприятие 001",
-    "date": "2026-11",
-    "level": "Школьный",
-    "direction": "Математика",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_6543d6b6dbd48eba59c7c01496433c0c",
-    "name": "ТЕСТ: расширенное мероприятие 045",
-    "date": "2026-11",
-    "level": "Региональный",
-    "direction": "Английский язык",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_1c39c4b675ab0e224e83a94af896d330",
-    "name": "ТЕСТ: расширенное мероприятие 022",
-    "date": "2026-11",
-    "level": "Межрегиональный",
-    "direction": "Физика",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_0f1a4f9f82e6537fea2d4fb7e93205e1",
-    "name": "ТЕСТ: расширенное мероприятие 013",
-    "date": "2026-11",
-    "level": "Сетевой",
-    "direction": "Межпредметный",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_730591cb100a949787559a1c0072cf25",
-    "name": "ТЕСТ: расширенное мероприятие 017",
-    "date": "2026-11",
-    "level": "Региональный",
-    "direction": "Окружающий мир",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_528266f24271c00cbe646ff9236ee0e6",
-    "name": "ТЕСТ: расширенное мероприятие 037",
-    "date": "2026-11",
-    "level": "Область",
-    "direction": "Математика",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_a783657465b6438bca60139b3a38143f",
-    "name": "ТЕСТ: расширенное мероприятие 018",
-    "date": "2026-11",
-    "level": "Всероссийский",
-    "direction": "Другое",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_fb62380d46e5e193b5a470654e5f4ad8",
-    "name": "ТЕСТ: расширенное мероприятие 020",
-    "date": "2026-11",
-    "level": "Национальный",
-    "direction": "Русский язык",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 1,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_856ab087f2f20ccd3cf85771b6370c6a",
-    "name": "ТЕСТ: олимпиада Бета",
-    "date": "2026-12",
-    "level": "Муниципальный",
-    "direction": null,
-    "participants_count": 4,
-    "it-cube_participants_count": 2,
-    "results": {
-      "Победитель": 1,
       "Призер": 0,
       "Участник": 3,
       "Лауреат": 0,
@@ -1242,13 +198,211 @@
     "results_updated_at": null
   },
   {
-    "event_id": "evt_41c95583823124e6949ed0dbe7896be7",
-    "name": "ТЕСТ: новое мероприятие Excel",
-    "date": "2026-12",
-    "level": "Муниципальный",
-    "direction": "Химия",
+    "event_id": "evt_604fb0f22ae9d1d8d1a52d2f12627a2c",
+    "name": "районный этап XIV городсой открытой научно-практической конференции научного общества учащихся \"Сибирь\"",
+    "date": null,
+    "level": "Район",
+    "direction": "Другое",
     "participants_count": 1,
-    "it-cube_participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_3c7cf6b32245e7eddf17dd6906ca24fa",
+    "name": "X Открытый городской конкурс детско-юношеской журналистики «Это наш край»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 4,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 4
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_c72a94bf78246acd77bdfd062e60f610",
+    "name": "Всероссийский конкурс юных чтецов «Живая классика»",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_8b40e6349c76183c449c3e034a18adb4",
+    "name": "Сибирский фестиваль \"Литературной путешествие - 2025\" на иностранном языке",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Гуманитарный",
+    "participants_count": 15,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 15,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_d648cd56c6e14f11972fce5029246e64",
+    "name": "ВСОШ. Муниципальный этап (робототехника)",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Технический",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_f39c27e9f0906d75ff3c4342b1613c57",
+    "name": "Региональный Чемпионат «Профессионалы» \"Экономика\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_cccf75927fc2ae53c65f97f6c61217de",
+    "name": "Городской литературно-творческий конкурс «О великий, могучий русский язык!»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 1,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_32551fa0ab1e5779232a6c4a8882d1cc",
+    "name": "Всероссийский конкурс литературного творчества «Проба пера» для учеников 5-11-х классов",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_32094e2ef0ffeb9a2add3e7288a120da",
+    "name": "ВСОШ по русскому языку",
+    "date": null,
+    "level": "Другое",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_1f3f98cf4a8205695b4dd0f73e388c63",
+    "name": "Всероссийский конкурс сочинений",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_0a122a91cfb14b87c6c7bdd187cab6fc",
+    "name": "XLV городская открытая научно-практическая конференция Новосибирского научного общества учащихся «Сибирь»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_307e9e15280dfa789bc18425d3bddf38",
+    "name": "Всероссийский конкурс эссе для школьников \"Освоение космоса: человек или робот?\"",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
     "results": {
       "Победитель": 0,
       "Призер": 0,
@@ -1260,13 +414,1147 @@
     "results_updated_at": null
   },
   {
-    "event_id": "evt_739b8cd428fd79e04d29e3c2e830db82",
-    "name": "ТЕСТ: хакатон Гамма",
-    "date": "2026-12",
-    "level": "Другое",
+    "event_id": "evt_39a65a7125d0824159a9c255701571ef",
+    "name": "ХIII научный конкурс исследовательских проектов обучающихся \"Развитие инженерной мысли: от прошлого в будущее\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_1f00c5f0bf25ad5d7624a71d3729c9f3",
+    "name": "Городской конкурс исследовательских проектов младших школьников «Мое первое открытие»",
+    "date": null,
+    "level": "Город",
+    "direction": "Окружающий мир",
+    "participants_count": 6,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 6
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_1c88d908b9300d555f7715af6a478603",
+    "name": "Марафон школьных СМИ России",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 3
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_9a72437c88ca7fde913ff17ff1e330eb",
+    "name": "FEvr/arT",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_a0a80b080c64374b6d50e0c450f5c92c",
+    "name": "III Региональная олимпиада «Основы православной культуры»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_1c04beab72a733397d669153bdd96ad3",
+    "name": "Открытый городской фестиваль экранного творчества «Заря»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 6,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 6
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_ab30c8ef940bd862a1af542955b36470",
+    "name": "Менделеевский международный конкурс для школьников",
+    "date": null,
+    "level": "Международный",
     "direction": "Другое",
     "participants_count": 1,
-    "it-cube_participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_5f67e730628d9c14cddaca6b7c620adf",
+    "name": "Всероссийская олимпиада школьников по русскому языку",
+    "date": null,
+    "level": "Школьный",
+    "direction": "Гуманитарный",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 3,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_8929c766011d721f6d0d29bbb77765d3",
+    "name": "XIII Открытый новосибирский\n технологический фестиваль «Спорт. Творчество. Интеллект»  в направлении «Scratch-Cross»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_f86828fc2f3495f0547ccd0f8f8b00cd",
+    "name": "Олимпиада \"Гранит науки\" по информатике",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_2a5f9e956e4ae9904dd88983ea6eccfc",
+    "name": "Международный фестиваль робототехники «РобоФинист»",
+    "date": null,
+    "level": "Международный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_33c2c512fe32f0ed89d9191496058932",
+    "name": "XXIX городской конкурс детских и юношеских СМИ «МедиаАмбассадоры НСК»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 15,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 15
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_9d3233ab73f407fb0799193c1fbae081",
+    "name": "НПК НОУ «Сибирь»",
+    "date": null,
+    "level": "Район",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_3dc7beffd0b244ce848ef9ba13ae6c2e",
+    "name": "Межвузовская  олимпиада школьников «Будущее Сибири»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Физика",
+    "participants_count": 14,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 13
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_824d37e4bf2551f1f5bb8771f86d20f7",
+    "name": "Муниципаольный этап ВсОШ",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_7e05a7a32614d8ae5eace16eb68c1ebf",
+    "name": "Региональный Чемпионат «Профессионалы» \"Электроника\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_28f714aae4d11af499fb34be545e27d8",
+    "name": "Професионалы",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_568fd682ab0136d0e19e9c7438b32050",
+    "name": "Городская математическая игра для 8 классов «Геометрический лабиринт»",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Другое",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 3,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_47af148716a2ced7ab96179db83f94d2",
+    "name": "Открытый Новосибирский технологический фестиваль \"Спорт. Творчество. Интеллект\" (Инженерные игры)",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_93460847087ea620df5a011c7a3fc61b",
+    "name": "Региональный конкурс научно-технологических проектов для школ-кандидатов в проект ШАПС",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_790b3faeaf28cb78189af9d2085afcfa",
+    "name": "Городская открытая научно-практическая конференция НОУ \"Сибирь\"",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 1,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_ad27159ade7958a130497d099aab81e0",
+    "name": "основной отборочный этап Всесибирской Открытой олимпиады школьников по биологии",
+    "date": null,
+    "level": "Межрегиональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_388c12c951e79678f506afff253263f7",
+    "name": "городской  конкурс проектов 5-8 классов",
+    "date": null,
+    "level": "Город",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 1,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_3cc2c7f24f4816a62bb42cc15b18b27f",
+    "name": "Региональная НПК «Высший пилотаж»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_557e0c5b61312db17bfb5d29429968fe",
+    "name": "Всероссийская олимпиада школьников по литературе",
+    "date": null,
+    "level": "Школьный",
+    "direction": "Гуманитарный",
+    "participants_count": 4,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 3,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_9531ec6c74305593b304640b4de54391",
+    "name": "Городской интеллектуальный турнир \"Приоткрывая тайну\"",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 5,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 5,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_02e10797240cd1f82bccbe13e61ace56",
+    "name": "Олимпиада по программированию на Python среди обучающихся ОУ г. Новосибирска и Новосибирской области",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_e35f9c09217bc463f9c6c18352ae7fa9",
+    "name": "Городская математическая игра «Эврика» среди лицеев и гимназий города Новосибирска",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Технический",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 3
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_b5838be4af3bb71fef01156a7944981f",
+    "name": "Региональный этап конкурса «Большие вызовы»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_599d004495b5f9ebb4d100c0102a80b7",
+    "name": "Всероссийиская предметная олимпиада младших школьников/ Городская предметная олимпиада младших школьников",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Математика",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 3
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_482611f49e956bfd0fe8ffaa78fbcfa7",
+    "name": "Всероссийская олимпиада по программированию «CodeMaster Challenge» в номинации Junior",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_dc9a60319ea1302e550bd6e79c01129b",
+    "name": "Всесибирская олимпиада школьников биология",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 2,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_fe1cd127326dcb69ee3a77de3fcc9828",
+    "name": "XVII городского конкурса юношеских журналистских материалов «Ни дня без строчки»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 4,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 4
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_57e9a1323a80ccd5ef6b5925f80a1fa4",
+    "name": "Плехановская олимпиада школьников по русскому языку",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_e11e20fa6d2b213e6ed56794334a19be",
+    "name": "Региональный этап НТО \"Разработка мобильных приложений\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_446ff8df070111c13cb62e070138c355",
+    "name": "Региональный Чемпионат «Профессионалы» \"Разработка мобильных приложений\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_60bf99d12c89ee3ae040627955cc37a7",
+    "name": "Всесибирская олимпиада школьников физика",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_903e14690242f139757135d79f3ff096",
+    "name": "районный этап городского конкурса проектов обучающихся 5-8 классов",
+    "date": null,
+    "level": "Район",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 1,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_b4aee7fdf02504823d5813c8fc02a993",
+    "name": "ВСОШ по литературе",
+    "date": null,
+    "level": "Другое",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_debee7eb26615f026baad45d4fa98aa2",
+    "name": "Образовательная программа «Проектная IT-смена» на базе Образовательного парка им. О. Кошевого",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_ceffc0c92a3b297aea0e78023e3bbb5b",
+    "name": "Тихомировские чтения",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Гуманитарный",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 2,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_974241a3922c36b9398ecaa825c53859",
+    "name": "Всероссийская акция «Удиви учителя»",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_2afe734e85711e6dfc952f5b7aa0d5ba",
+    "name": "Диктант Здоровья",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 4,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 4
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_e1dad06b37775edb36840f34ecc0c988",
+    "name": "Комплекс нормативов технологической грамотности «ТехноГТО»",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Технический",
+    "participants_count": 4,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 4
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_5633ed5e348a3c15da0a5864d15cf280",
+    "name": "ИКАР",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_91812b88bfb76f1fe36ae9bd3dc65c2e",
+    "name": "Региональный Чемпионат «Профессионалы» \"Разработка виртуальной и дополненной реальности\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 2,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_b098f2d5d5268ea1dd468bc6c6f2cc6d",
+    "name": "Всероссийская предметная олимпиада школьников по экологии",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_467443b2447bf5480faef5fc41095d8d",
+    "name": "XIII научный конкурс исследовательских проектов «Развитие инженерной мысли: от прошлого в будущее»",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_ef409314ec62cf3b23369cfe5432d4ba",
+    "name": "региональный ирек Международного конкурса научно-технологиеских проектов \"Большие вызовы\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_aaad25a0400c33157ea9eedb1ccca3d9",
+    "name": "Ассорти 3D",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_6454d9e3d9270e74f7c54c2ca4123a27",
+    "name": "Олимпиада школьников «Гранит науки» по информатике",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_a40973360cd6daae74c997faf1fd156e",
+    "name": "XIV городская открытая научно-практическая конференция научного общества учащихся \"Сибирь\"",
+    "date": null,
+    "level": "Город",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_e9a389e31fbde273fba341962d1bf2d5",
+    "name": "V Региональный ивестиционный конкурс \"Техностартам-2026\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_a468bf28d3cd0ad3e0dd0b2371c0f950",
+    "name": "заключительный этап Всесибирской Открытой олимпиады школьников по биологии",
+    "date": null,
+    "level": "Межрегиональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_0846566ab8d20b2915210f71cbbc2385",
+    "name": "Городской конкурс БПЛА «Это мой мир!»",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Технический",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 3
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_9a64d826f4176ccb496258389effa4af",
+    "name": "Региональный Чемпионат «Профессионалы» \"Разработка виртуальных миров\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_08fc2153272c262c1f692b31b4b4a547",
+    "name": "ВСОШ. Муниципальный этап (ИИ)",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_dead20b27bcfa4f7b18475e87a4b8ef9",
+    "name": "II Международная конференция в НГТУ НЭТИ «Мой первый шаг в IT»",
+    "date": null,
+    "level": "Международный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_419e0bd568ea69cfc85c4ba8f528e4fc",
+    "name": "районный конкурс проектов 5-8 классов",
+    "date": null,
+    "level": "Район",
+    "direction": "Другое",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 3,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_631d7433298c1e658b80771bb62d25b5",
+    "name": "XXXIX Новосибирские Рождественские Чтения XV Тихомировские Чтения",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_1e8f5ae09d3c789c2185c4953901f34b",
+    "name": "Всероссийиская предметная олимпиада младших школьников. / Городская предметная олимпиада младших школьников",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Русский язык",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_6e01d6665edee6a435def0e31f9c9250",
+    "name": "Региональный конкурс научно-технологических проектов",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_8e206b2ffa528f72ed148101df6cf1af",
+    "name": "Городская предметная олимпиада младших школьников",
+    "date": null,
+    "level": "Город",
+    "direction": "Окружающий мир",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 3
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_dce26223ee31f8a8a8b7a0aa17c1999d",
+    "name": "Робофинист. Интеллектуальное сумо 15х15: образовательные конструкторы",
+    "date": "2027-03",
+    "level": "Международный",
+    "direction": "Неизвестно",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
     "results": {
       "Победитель": 0,
       "Призер": 0,
