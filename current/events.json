@@ -1,780 +1,6 @@
 [
   {
-    "event_id": "evt_d140cc8555910d0d7d4b2c30cb123a64",
-    "name": "Межрегиональный Чемпионат \" Профессионалы\"",
-    "date": null,
-    "level": "Межрегиональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_0125636b30d0869225a751fc7c1f0745",
-    "name": "Городской конкурс проектов обучающихся 5-8-х классов",
-    "date": null,
-    "level": "Город",
-    "direction": "Гуманитарный",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 2,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_5061118f3fd286c9cff0b2db51ce104e",
-    "name": "ОТКРЫТЫЕ ГОРОДСКИЕ СОРЕВНОВАНИЯ ПО РОБОТОТЕХНИКЕ «ИНЖЕНЕРЫ БУДУЩЕГО. БИТВА РОБОТОВ»",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 2
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_ab502803678ab0b972e47c1a0193bb5b",
-    "name": "Праздник-конкурс, посвящённый 130-тилетию С.А. Есенина. Гимназия№ 1.",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Другое",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 2
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_cd241061bca8d1d8fa933bcad21d0387",
-    "name": "Университетская олимпиада школьников \"Бельчонок\" по математике",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_2193c2e5b0e3afe8d6670e68ac35f3cc",
-    "name": "Всероссийский экологический диктант",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Другое",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 2
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_ff2930834f5eae8e16baea5aacc073a5",
-    "name": "Всероссийская акция «Школа. Новый год»",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Гуманитарный",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_a55c4e776eba37c973427c4c58f3396d",
-    "name": "Международные молодежные робототехнические соревнования «Кубок РТК»",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 2
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_3c19a37e422b6ea779363ddea5be94d7",
-    "name": "Всесибирская олимпиада школьников математика",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Другое",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 2,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_587fc6d6fccfca4b8245bc3c1ea55f03",
-    "name": "Городской литературно-краеведческий конкурс «Читая сибирскую литературу»",
-    "date": null,
-    "level": "Город",
-    "direction": "Гуманитарный",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_fdfd7ee1193f7e568fc5fba887d6626f",
-    "name": "Международный конкурс чтецов \"Живая классика\"",
-    "date": null,
-    "level": "Школьный",
-    "direction": "Гуманитарный",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 3,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_604fb0f22ae9d1d8d1a52d2f12627a2c",
-    "name": "районный этап XIV городсой открытой научно-практической конференции научного общества учащихся \"Сибирь\"",
-    "date": null,
-    "level": "Район",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_3c7cf6b32245e7eddf17dd6906ca24fa",
-    "name": "X Открытый городской конкурс детско-юношеской журналистики «Это наш край»",
-    "date": null,
-    "level": "Город",
-    "direction": "Гуманитарный",
-    "participants_count": 4,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 4
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_c72a94bf78246acd77bdfd062e60f610",
-    "name": "Всероссийский конкурс юных чтецов «Живая классика»",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_8b40e6349c76183c449c3e034a18adb4",
-    "name": "Сибирский фестиваль \"Литературной путешествие - 2025\" на иностранном языке",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Гуманитарный",
-    "participants_count": 15,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 15,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_d648cd56c6e14f11972fce5029246e64",
-    "name": "ВСОШ. Муниципальный этап (робототехника)",
-    "date": null,
-    "level": "Муниципальный",
-    "direction": "Технический",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_f39c27e9f0906d75ff3c4342b1613c57",
-    "name": "Региональный Чемпионат «Профессионалы» \"Экономика\"",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_cccf75927fc2ae53c65f97f6c61217de",
-    "name": "Городской литературно-творческий конкурс «О великий, могучий русский язык!»",
-    "date": null,
-    "level": "Город",
-    "direction": "Гуманитарный",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_32551fa0ab1e5779232a6c4a8882d1cc",
-    "name": "Всероссийский конкурс литературного творчества «Проба пера» для учеников 5-11-х классов",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Гуманитарный",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_32094e2ef0ffeb9a2add3e7288a120da",
-    "name": "ВСОШ по русскому языку",
-    "date": null,
-    "level": "Другое",
-    "direction": "Другое",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 2
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_1f3f98cf4a8205695b4dd0f73e388c63",
-    "name": "Всероссийский конкурс сочинений",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_0a122a91cfb14b87c6c7bdd187cab6fc",
-    "name": "XLV городская открытая научно-практическая конференция Новосибирского научного общества учащихся «Сибирь»",
-    "date": null,
-    "level": "Город",
-    "direction": "Гуманитарный",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 2
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_307e9e15280dfa789bc18425d3bddf38",
-    "name": "Всероссийский конкурс эссе для школьников \"Освоение космоса: человек или робот?\"",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Гуманитарный",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 1,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_39a65a7125d0824159a9c255701571ef",
-    "name": "ХIII научный конкурс исследовательских проектов обучающихся \"Развитие инженерной мысли: от прошлого в будущее\"",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_1f00c5f0bf25ad5d7624a71d3729c9f3",
-    "name": "Городской конкурс исследовательских проектов младших школьников «Мое первое открытие»",
-    "date": null,
-    "level": "Город",
-    "direction": "Окружающий мир",
-    "participants_count": 6,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 6
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_1c88d908b9300d555f7715af6a478603",
-    "name": "Марафон школьных СМИ России",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Гуманитарный",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 3
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_9a72437c88ca7fde913ff17ff1e330eb",
-    "name": "FEvr/arT",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Другое",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 2
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_a0a80b080c64374b6d50e0c450f5c92c",
-    "name": "III Региональная олимпиада «Основы православной культуры»",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Гуманитарный",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_1c04beab72a733397d669153bdd96ad3",
-    "name": "Открытый городской фестиваль экранного творчества «Заря»",
-    "date": null,
-    "level": "Город",
-    "direction": "Гуманитарный",
-    "participants_count": 6,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 6
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_ab30c8ef940bd862a1af542955b36470",
-    "name": "Менделеевский международный конкурс для школьников",
-    "date": null,
-    "level": "Международный",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_5f67e730628d9c14cddaca6b7c620adf",
-    "name": "Всероссийская олимпиада школьников по русскому языку",
-    "date": null,
-    "level": "Школьный",
-    "direction": "Гуманитарный",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 3,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_8929c766011d721f6d0d29bbb77765d3",
-    "name": "XIII Открытый новосибирский\n технологический фестиваль «Спорт. Творчество. Интеллект»  в направлении «Scratch-Cross»",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_f86828fc2f3495f0547ccd0f8f8b00cd",
-    "name": "Олимпиада \"Гранит науки\" по информатике",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_2a5f9e956e4ae9904dd88983ea6eccfc",
-    "name": "Международный фестиваль робототехники «РобоФинист»",
-    "date": null,
-    "level": "Международный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_33c2c512fe32f0ed89d9191496058932",
-    "name": "XXIX городской конкурс детских и юношеских СМИ «МедиаАмбассадоры НСК»",
-    "date": null,
-    "level": "Город",
-    "direction": "Гуманитарный",
-    "participants_count": 15,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 15
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_9d3233ab73f407fb0799193c1fbae081",
-    "name": "НПК НОУ «Сибирь»",
-    "date": null,
-    "level": "Район",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_3dc7beffd0b244ce848ef9ba13ae6c2e",
-    "name": "Межвузовская  олимпиада школьников «Будущее Сибири»",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Физика",
-    "participants_count": 14,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 13
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_824d37e4bf2551f1f5bb8771f86d20f7",
-    "name": "Муниципаольный этап ВсОШ",
-    "date": null,
-    "level": "Муниципальный",
-    "direction": "Гуманитарный",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_7e05a7a32614d8ae5eace16eb68c1ebf",
-    "name": "Региональный Чемпионат «Профессионалы» \"Электроника\"",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_28f714aae4d11af499fb34be545e27d8",
-    "name": "Професионалы",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Другое",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_568fd682ab0136d0e19e9c7438b32050",
-    "name": "Городская математическая игра для 8 классов «Геометрический лабиринт»",
-    "date": null,
-    "level": "Муниципальный",
-    "direction": "Другое",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 3,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_47af148716a2ced7ab96179db83f94d2",
-    "name": "Открытый Новосибирский технологический фестиваль \"Спорт. Творчество. Интеллект\" (Инженерные игры)",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 2
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_93460847087ea620df5a011c7a3fc61b",
-    "name": "Региональный конкурс научно-технологических проектов для школ-кандидатов в проект ШАПС",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_790b3faeaf28cb78189af9d2085afcfa",
+    "event_id": "evt_4dbc23af7b8506f90b7df78b60c0cec2",
     "name": "Городская открытая научно-практическая конференция НОУ \"Сибирь\"",
     "date": null,
     "level": "Муниципальный",
@@ -792,709 +18,7 @@
     "results_updated_at": null
   },
   {
-    "event_id": "evt_ad27159ade7958a130497d099aab81e0",
-    "name": "основной отборочный этап Всесибирской Открытой олимпиады школьников по биологии",
-    "date": null,
-    "level": "Межрегиональный",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_388c12c951e79678f506afff253263f7",
-    "name": "городской  конкурс проектов 5-8 классов",
-    "date": null,
-    "level": "Город",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_3cc2c7f24f4816a62bb42cc15b18b27f",
-    "name": "Региональная НПК «Высший пилотаж»",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_557e0c5b61312db17bfb5d29429968fe",
-    "name": "Всероссийская олимпиада школьников по литературе",
-    "date": null,
-    "level": "Школьный",
-    "direction": "Гуманитарный",
-    "participants_count": 4,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 3,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_9531ec6c74305593b304640b4de54391",
-    "name": "Городской интеллектуальный турнир \"Приоткрывая тайну\"",
-    "date": null,
-    "level": "Город",
-    "direction": "Гуманитарный",
-    "participants_count": 5,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 5,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_02e10797240cd1f82bccbe13e61ace56",
-    "name": "Олимпиада по программированию на Python среди обучающихся ОУ г. Новосибирска и Новосибирской области",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_e35f9c09217bc463f9c6c18352ae7fa9",
-    "name": "Городская математическая игра «Эврика» среди лицеев и гимназий города Новосибирска",
-    "date": null,
-    "level": "Муниципальный",
-    "direction": "Технический",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 3
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_b5838be4af3bb71fef01156a7944981f",
-    "name": "Региональный этап конкурса «Большие вызовы»",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_599d004495b5f9ebb4d100c0102a80b7",
-    "name": "Всероссийиская предметная олимпиада младших школьников/ Городская предметная олимпиада младших школьников",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Математика",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 3
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_482611f49e956bfd0fe8ffaa78fbcfa7",
-    "name": "Всероссийская олимпиада по программированию «CodeMaster Challenge» в номинации Junior",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_dc9a60319ea1302e550bd6e79c01129b",
-    "name": "Всесибирская олимпиада школьников биология",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Другое",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 2,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_fe1cd127326dcb69ee3a77de3fcc9828",
-    "name": "XVII городского конкурса юношеских журналистских материалов «Ни дня без строчки»",
-    "date": null,
-    "level": "Город",
-    "direction": "Гуманитарный",
-    "participants_count": 4,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 4
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_57e9a1323a80ccd5ef6b5925f80a1fa4",
-    "name": "Плехановская олимпиада школьников по русскому языку",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Гуманитарный",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_e11e20fa6d2b213e6ed56794334a19be",
-    "name": "Региональный этап НТО \"Разработка мобильных приложений\"",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_446ff8df070111c13cb62e070138c355",
-    "name": "Региональный Чемпионат «Профессионалы» \"Разработка мобильных приложений\"",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_60bf99d12c89ee3ae040627955cc37a7",
-    "name": "Всесибирская олимпиада школьников физика",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_903e14690242f139757135d79f3ff096",
-    "name": "районный этап городского конкурса проектов обучающихся 5-8 классов",
-    "date": null,
-    "level": "Район",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 1,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_b4aee7fdf02504823d5813c8fc02a993",
-    "name": "ВСОШ по литературе",
-    "date": null,
-    "level": "Другое",
-    "direction": "Другое",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 2
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_debee7eb26615f026baad45d4fa98aa2",
-    "name": "Образовательная программа «Проектная IT-смена» на базе Образовательного парка им. О. Кошевого",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_ceffc0c92a3b297aea0e78023e3bbb5b",
-    "name": "Тихомировские чтения",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Гуманитарный",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 2,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_974241a3922c36b9398ecaa825c53859",
-    "name": "Всероссийская акция «Удиви учителя»",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Гуманитарный",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_2afe734e85711e6dfc952f5b7aa0d5ba",
-    "name": "Диктант Здоровья",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Другое",
-    "participants_count": 4,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 4
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_e1dad06b37775edb36840f34ecc0c988",
-    "name": "Комплекс нормативов технологической грамотности «ТехноГТО»",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Технический",
-    "participants_count": 4,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 4
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_5633ed5e348a3c15da0a5864d15cf280",
-    "name": "ИКАР",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_91812b88bfb76f1fe36ae9bd3dc65c2e",
-    "name": "Региональный Чемпионат «Профессионалы» \"Разработка виртуальной и дополненной реальности\"",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 2,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_b098f2d5d5268ea1dd468bc6c6f2cc6d",
-    "name": "Всероссийская предметная олимпиада школьников по экологии",
-    "date": null,
-    "level": "Муниципальный",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_467443b2447bf5480faef5fc41095d8d",
-    "name": "XIII научный конкурс исследовательских проектов «Развитие инженерной мысли: от прошлого в будущее»",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Гуманитарный",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_ef409314ec62cf3b23369cfe5432d4ba",
-    "name": "региональный ирек Международного конкурса научно-технологиеских проектов \"Большие вызовы\"",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_aaad25a0400c33157ea9eedb1ccca3d9",
-    "name": "Ассорти 3D",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Другое",
-    "participants_count": 2,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 2
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_6454d9e3d9270e74f7c54c2ca4123a27",
-    "name": "Олимпиада школьников «Гранит науки» по информатике",
-    "date": null,
-    "level": "Всероссийский",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_a40973360cd6daae74c997faf1fd156e",
-    "name": "XIV городская открытая научно-практическая конференция научного общества учащихся \"Сибирь\"",
-    "date": null,
-    "level": "Город",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_e9a389e31fbde273fba341962d1bf2d5",
-    "name": "V Региональный ивестиционный конкурс \"Техностартам-2026\"",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_a468bf28d3cd0ad3e0dd0b2371c0f950",
-    "name": "заключительный этап Всесибирской Открытой олимпиады школьников по биологии",
-    "date": null,
-    "level": "Межрегиональный",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 1
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_0846566ab8d20b2915210f71cbbc2385",
-    "name": "Городской конкурс БПЛА «Это мой мир!»",
-    "date": null,
-    "level": "Муниципальный",
-    "direction": "Технический",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 3
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_9a64d826f4176ccb496258389effa4af",
-    "name": "Региональный Чемпионат «Профессионалы» \"Разработка виртуальных миров\"",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_08fc2153272c262c1f692b31b4b4a547",
-    "name": "ВСОШ. Муниципальный этап (ИИ)",
-    "date": null,
-    "level": "Муниципальный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_dead20b27bcfa4f7b18475e87a4b8ef9",
-    "name": "II Международная конференция в НГТУ НЭТИ «Мой первый шаг в IT»",
-    "date": null,
-    "level": "Международный",
-    "direction": "Технический",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 0,
-      "Призер": 1,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_419e0bd568ea69cfc85c4ba8f528e4fc",
-    "name": "районный конкурс проектов 5-8 классов",
-    "date": null,
-    "level": "Район",
-    "direction": "Другое",
-    "participants_count": 3,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 3,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_631d7433298c1e658b80771bb62d25b5",
-    "name": "XXXIX Новосибирские Рождественские Чтения XV Тихомировские Чтения",
-    "date": null,
-    "level": "Региональный",
-    "direction": "Другое",
-    "participants_count": 1,
-    "it-cube_participants_count": 0,
-    "results": {
-      "Победитель": 1,
-      "Призер": 0,
-      "Участник": 0,
-      "Лауреат": 0,
-      "Финалист": 0,
-      "Другое": 0
-    },
-    "results_updated_at": null
-  },
-  {
-    "event_id": "evt_1e8f5ae09d3c789c2185c4953901f34b",
+    "event_id": "evt_604bc29cd02f92834c9d82ee8a1ffa97",
     "name": "Всероссийиская предметная олимпиада младших школьников. / Городская предметная олимпиада младших школьников",
     "date": null,
     "level": "Всероссийский",
@@ -1512,7 +36,61 @@
     "results_updated_at": null
   },
   {
-    "event_id": "evt_6e01d6665edee6a435def0e31f9c9250",
+    "event_id": "evt_60b9c393db012f6673cc8286e0874bd6",
+    "name": "основной отборочный этап Всесибирской Открытой олимпиады школьников по биологии",
+    "date": null,
+    "level": "Межрегиональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_72ef43852b75098c9d13dd25791aefeb",
+    "name": "Всероссийиская предметная олимпиада младших школьников/ Городская предметная олимпиада младших школьников",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Математика",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 3
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_c7d262964b5066c79d5b4ce049abfca7",
+    "name": "III Региональная олимпиада «Основы православной культуры»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_6aa5c2c0343eb46ee04d9512e7bb2861",
     "name": "Региональный конкурс научно-технологических проектов",
     "date": null,
     "level": "Региональный",
@@ -1530,7 +108,475 @@
     "results_updated_at": null
   },
   {
-    "event_id": "evt_8e206b2ffa528f72ed148101df6cf1af",
+    "event_id": "evt_eb642732e5346b74bfe636045845e021",
+    "name": "Всероссийский конкурс литературного творчества «Проба пера» для учеников 5-11-х классов",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_55f1c44bbb42adbb74e62e18b8333043",
+    "name": "Всероссийская олимпиада школьников по русскому языку",
+    "date": null,
+    "level": "Школьный",
+    "direction": "Гуманитарный",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 3,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_54a3ad2b695555c7456e4b0b0b033605",
+    "name": "Менделеевский международный конкурс для школьников",
+    "date": null,
+    "level": "Международный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_e16d04e534e53b2901bdfccfcfbae054",
+    "name": "XIII научный конкурс исследовательских проектов «Развитие инженерной мысли: от прошлого в будущее»",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_62f9947694e09011de59d4e2cd59da0a",
+    "name": "II Международная конференция в НГТУ НЭТИ «Мой первый шаг в IT»",
+    "date": null,
+    "level": "Международный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_3aa2a4a2d74ef8305aa1a510cd01a896",
+    "name": "Городской интеллектуальный турнир \"Приоткрывая тайну\"",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 5,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 5,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_86ee79506a006ca0494edd77c232eea7",
+    "name": "Всероссийская акция «Удиви учителя»",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_16fed82c2102c1985576f65c885e5029",
+    "name": "Международные молодежные робототехнические соревнования «Кубок РТК»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_cb28089e246f20ac0fdfccc5c18d99fd",
+    "name": "Городской литературно-творческий конкурс «О великий, могучий русский язык!»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 1,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_e7b61481baa2b2255e4510ceb301ca96",
+    "name": "Праздник-конкурс, посвящённый 130-тилетию С.А. Есенина. Гимназия№ 1.",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_c6629272668f77db0c6d8232eeb0d490",
+    "name": "Всероссийский конкурс сочинений",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_f9882a51e178a81c004e0a4eaf606f3b",
+    "name": "районный этап XIV городсой открытой научно-практической конференции научного общества учащихся \"Сибирь\"",
+    "date": null,
+    "level": "Район",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_42aa25b61c2198406a0c68c5fab789d4",
+    "name": "Региональный Чемпионат «Профессионалы» \"Экономика\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_870b8f254ece4f683e337fa20a190ea1",
+    "name": "ВСОШ. Муниципальный этап (ИИ)",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_d7c5fe8547903229ecec3bcd6bc5f094",
+    "name": "Всероссийская акция «Школа. Новый год»",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_d97b733fcb389285435c21d227d983f2",
+    "name": "Професионалы",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_711e08080030563a99f5302966d8f7d4",
+    "name": "ХIII научный конкурс исследовательских проектов обучающихся \"Развитие инженерной мысли: от прошлого в будущее\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_414f3e9348c995d8603f949d7431f3ed",
+    "name": "городской  конкурс проектов 5-8 классов",
+    "date": null,
+    "level": "Город",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 1,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_129d7329d6761fe5105e964c1e0d125c",
+    "name": "Всероссийская олимпиада по программированию «CodeMaster Challenge» в номинации Junior",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_21892c7fbd17373f9ec0049263343275",
+    "name": "Олимпиада по программированию на Python среди обучающихся ОУ г. Новосибирска и Новосибирской области",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_bce262a09d02605b2310dfbb9016f96d",
+    "name": "Региональный Чемпионат «Профессионалы» \"Электроника\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_d820a17b5b6451bb34e5b415a9aff558",
+    "name": "НПК НОУ «Сибирь»",
+    "date": null,
+    "level": "Район",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_6354c8d65c6e5b2de3859ba1c48d79fc",
+    "name": "XLV городская открытая научно-практическая конференция Новосибирского научного общества учащихся «Сибирь»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_5e29597aa41503852f76506947462ff2",
+    "name": "Региональный конкурс научно-технологических проектов для школ-кандидатов в проект ШАПС",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_29c17387243db2eb322d9671c8f5709b",
+    "name": "Региональный этап конкурса «Большие вызовы»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_376f41a403df87d4a9c4dce767503c9c",
+    "name": "районный этап городского конкурса проектов обучающихся 5-8 классов",
+    "date": null,
+    "level": "Район",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 1,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_950a259d858315594096f99c75f204d7",
     "name": "Городская предметная олимпиада младших школьников",
     "date": null,
     "level": "Город",
@@ -1548,7 +594,1267 @@
     "results_updated_at": null
   },
   {
-    "event_id": "evt_dce26223ee31f8a8a8b7a0aa17c1999d",
+    "event_id": "evt_8abe8c337f2eb78b438dc2c80007e0ec",
+    "name": "Всесибирская олимпиада школьников математика",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 2,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_51c91101f65b6896d42950149f42ca27",
+    "name": "ИКАР",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_f3e23995d657a89bf8bb121331177b64",
+    "name": "Тихомировские чтения",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Гуманитарный",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 2,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_bd3b1d53bd51a2816b608a01ec11374c",
+    "name": "Комплекс нормативов технологической грамотности «ТехноГТО»",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Технический",
+    "participants_count": 4,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 4
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_bfc113fab1af441f2a781aaf209da990",
+    "name": "Всероссийская олимпиада школьников по литературе",
+    "date": null,
+    "level": "Школьный",
+    "direction": "Гуманитарный",
+    "participants_count": 4,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 3,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_96250a54cd89f69df557b020cebfe9f0",
+    "name": "Плехановская олимпиада школьников по русскому языку",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_861f472aa0b215eacc002e8a0147b2ec",
+    "name": "Региональная НПК «Высший пилотаж»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_436d406dcf9ceabe01f7ad1592811315",
+    "name": "районный конкурс проектов 5-8 классов",
+    "date": null,
+    "level": "Район",
+    "direction": "Другое",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 3,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_95e445ed7184329038cb12813e5aefbd",
+    "name": "Городская математическая игра для 8 классов «Геометрический лабиринт»",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Другое",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 3,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_eb0a433b71d8f790587a762975b9090d",
+    "name": "X Открытый городской конкурс детско-юношеской журналистики «Это наш край»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 4,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 4
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_4fd7962d0c8c3c03bc34fb0d1f8dd42b",
+    "name": "V Региональный ивестиционный конкурс \"Техностартам-2026\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_46ee71687ef3c7158dfa53f21f69febc",
+    "name": "Региональный Чемпионат «Профессионалы» \"Разработка виртуальных миров\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_261a70057345f01298d7e1ffa9b9357c",
+    "name": "Олимпиада школьников «Гранит науки» по информатике",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_2e17617039b374d6fc500214158bd9e9",
+    "name": "ВСОШ по русскому языку",
+    "date": null,
+    "level": "Другое",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_c187686b32371fbc3325ea75ff48ef33",
+    "name": "Городской конкурс исследовательских проектов младших школьников «Мое первое открытие»",
+    "date": null,
+    "level": "Город",
+    "direction": "Окружающий мир",
+    "participants_count": 6,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 6
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_820056ebb5c46a74759c6b5fa0a7ee09",
+    "name": "Всесибирская олимпиада школьников биология",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 2,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_2f6b1d589a1c6cc5331dc732803535e9",
+    "name": "Всероссийский конкурс эссе для школьников \"Освоение космоса: человек или робот?\"",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 1,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_c5e59689b386550a9d645389b8fe441d",
+    "name": "Всероссийский конкурс юных чтецов «Живая классика»",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_3f15409a3015cd1e3458c87a48f46b6f",
+    "name": "Городской конкурс БПЛА «Это мой мир!»",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Технический",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 3
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_73a7a619a1acbc8eecbd296daff2533b",
+    "name": "Всероссийский экологический диктант",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_890ce3c2229a76a011c8db1b842aaa4f",
+    "name": "региональный ирек Международного конкурса научно-технологиеских проектов \"Большие вызовы\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_07fc4ccd9b20759234368f2e7d377ad8",
+    "name": "Образовательная программа «Проектная IT-смена» на базе Образовательного парка им. О. Кошевого",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_49d6ff6b581364d86fe9e8a0661fc44f",
+    "name": "Открытый Новосибирский технологический фестиваль \"Спорт. Творчество. Интеллект\" (Инженерные игры)",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_b87591ee603e1a3929171e0978950482",
+    "name": "Межрегиональный Чемпионат \" Профессионалы\"",
+    "date": null,
+    "level": "Межрегиональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_b27139a4574e949cf5a568cd5f280534",
+    "name": "FEvr/arT",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_88fcc231f061f15aa7c641ed64cdac72",
+    "name": "ОТКРЫТЫЕ ГОРОДСКИЕ СОРЕВНОВАНИЯ ПО РОБОТОТЕХНИКЕ «ИНЖЕНЕРЫ БУДУЩЕГО. БИТВА РОБОТОВ»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_5af770bf71c54da62bdad3bf9fa6eb67",
+    "name": "Межвузовская  олимпиада школьников «Будущее Сибири»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Физика",
+    "participants_count": 14,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 13
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_cc5d26fcd711800a6c95fccc990b0c8c",
+    "name": "XXIX городской конкурс детских и юношеских СМИ «МедиаАмбассадоры НСК»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 15,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 15
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_86758e810a6702902f68a01c9086a6bb",
+    "name": "Марафон школьных СМИ России",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Гуманитарный",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 3
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_7f8aac8dc19856df260f5cf6756c6ab1",
+    "name": "Университетская олимпиада школьников \"Бельчонок\" по математике",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_26b8897b6aa5d2a372e47b2c48d65a52",
+    "name": "Муниципаольный этап ВсОШ",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_bfeec868b8825c6bf7812e8169ee74cf",
+    "name": "Открытый городской фестиваль экранного творчества «Заря»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 6,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 6
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_7902d2ec60a18a8e27163fffb5a9c18c",
+    "name": "Олимпиада \"Гранит науки\" по информатике",
+    "date": null,
+    "level": "Всероссийский",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_3baeee6c35989483c9d907b60806202a",
+    "name": "Ассорти 3D",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_62a7a046853079f54eb1e743ba8f2d4a",
+    "name": "Всесибирская олимпиада школьников физика",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_9c6d9ab321342cc4a9bd1f22495a0691",
+    "name": "Диктант Здоровья",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 4,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 4
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_f4a1ee939d4f9ac25410118a57953360",
+    "name": "ВСОШ. Муниципальный этап (робототехника)",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Технический",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_4b09eb1b0e2bfc10703c24d8d891385c",
+    "name": "Городской конкурс проектов обучающихся 5-8-х классов",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 2,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_dfa31c66a9c7b4f4c66f48343cfa16f1",
+    "name": "Региональный Чемпионат «Профессионалы» \"Разработка мобильных приложений\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_63b1a8d77d2d70be9cb275a2087dd06a",
+    "name": "XXXIX Новосибирские Рождественские Чтения XV Тихомировские Чтения",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_6c37de253dabc4a39562acfa1f425bd0",
+    "name": "Всероссийская предметная олимпиада школьников по экологии",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_92244bf6602950a187a69d6c378c2be6",
+    "name": "Региональный этап НТО \"Разработка мобильных приложений\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_29ecdb13451197ad1054b022c0445463",
+    "name": "Городской литературно-краеведческий конкурс «Читая сибирскую литературу»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_afc8904a20db5d54bec189062a8dfec2",
+    "name": "Международный конкурс чтецов \"Живая классика\"",
+    "date": null,
+    "level": "Школьный",
+    "direction": "Гуманитарный",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 3,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_bba1578c0368b1b0327f9806b2ffc43c",
+    "name": "заключительный этап Всесибирской Открытой олимпиады школьников по биологии",
+    "date": null,
+    "level": "Межрегиональный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_cd467022e4b24cb8214296f14f298322",
+    "name": "Региональный Чемпионат «Профессионалы» \"Разработка виртуальной и дополненной реальности\"",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 2,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_9eb52736b042722f53eae2c9d23808fd",
+    "name": "XVII городского конкурса юношеских журналистских материалов «Ни дня без строчки»",
+    "date": null,
+    "level": "Город",
+    "direction": "Гуманитарный",
+    "participants_count": 4,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 4
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_e38259962c7d1db488dc5c479fe33deb",
+    "name": "ВСОШ по литературе",
+    "date": null,
+    "level": "Другое",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 2
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_8ea7efc7650059f4e61d877797f3af27",
+    "name": "XIV городская открытая научно-практическая конференция научного общества учащихся \"Сибирь\"",
+    "date": null,
+    "level": "Город",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_676a4288c94118f8249305a75c7ee93e",
+    "name": "XIII Открытый новосибирский\n технологический фестиваль «Спорт. Творчество. Интеллект»  в направлении «Scratch-Cross»",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 1
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_f36953f86dda9cf49e4f26dc35878ad1",
+    "name": "Сибирский фестиваль \"Литературной путешествие - 2025\" на иностранном языке",
+    "date": null,
+    "level": "Региональный",
+    "direction": "Гуманитарный",
+    "participants_count": 15,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 15,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_a90e3556cda197e6f9d669c74ad06b4b",
+    "name": "Городская математическая игра «Эврика» среди лицеев и гимназий города Новосибирска",
+    "date": null,
+    "level": "Муниципальный",
+    "direction": "Технический",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 3
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_d32b17f8767c08f5c49f05b48d58c08b",
+    "name": "Фестиваль детско-молодёжных команд по транспортно-логистическим, космическим и беспилотным авиационным системам «Небо Первых 2.0»",
+    "date": "2026-10",
+    "level": "Другое",
+    "direction": "Другое",
+    "participants_count": 2,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 2,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_18415ec4f4110b1e47ff0b30a3a14910",
+    "name": "Муниципальный этап Всероссийского конкурса сочинений",
+    "date": "2026-10",
+    "level": "Другое",
+    "direction": "Другое",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 2,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_6deb6ea166da1579d9528ea41b6f52ad",
+    "name": "Международный фестиваль робототехники «РобоФинист»",
+    "date": "2026-10",
+    "level": "Международный",
+    "direction": "Технический",
+    "participants_count": 1,
+    "it-cube_participants_count": 1,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_957d73cc326c3873d9d4862cbf984e19",
+    "name": "Открытый Новосибирский технологический фестиваль «Спорт. Творчество. Интеллект» (Инженерные игры)",
+    "date": "2026-10",
+    "level": "Другое",
+    "direction": "Другое",
+    "participants_count": 7,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 7,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_60d00aae09d0aa8ce1f21d9a62bb3e5e",
+    "name": "Международный фестиваль робототехники «РобоФинист — 2026»",
+    "date": "2026-10",
+    "level": "Другое",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 1,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_da85f8cdd1ed2e818d3513e8671e5e7f",
+    "name": "ОТКРЫТЫЕ ГОРОДСКИЕ СОРЕВНОВАНИЯ ПО РОБОТОТЕХНИКЕ «ИНЖЕНЕРЫ БУДУЩЕГО. БИТВА РОБОТОВ»",
+    "date": "2026-10",
+    "level": "Региональный",
+    "direction": "Технический",
+    "participants_count": 3,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 2,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_5b5be284e490a2d68f8fe93d16d0e17d",
+    "name": "Турнир по пилотированию беспилотников среди школьников",
+    "date": "2026-10",
+    "level": "Муниципальный",
+    "direction": "Другое",
+    "participants_count": 6,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 3,
+      "Призер": 0,
+      "Участник": 3,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_6a7249300331dc079b1f6d3e5d495fa7",
+    "name": "Всероссийская олимпиада школьников по астрономии (муниципальный этап)",
+    "date": "2026-11",
+    "level": "Муниципальный",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 1,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_2491381e625679c6e0a4cb927cb32d7a",
+    "name": "Всероссийская олимпиада школьников по обществознанию (муниципальный этап)",
+    "date": "2026-11",
+    "level": "Муниципальный",
+    "direction": "Обществознание",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_df6f4c4f830083fe2c47a21c3f99d1f6",
+    "name": "Муниципальный этап ВсОШ по искусству",
+    "date": "2026-11",
+    "level": "Другое",
+    "direction": "Другое",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_1b4842b567f2477eeab0badf4bb8e743",
+    "name": "Международная студенческая научно-практическая конференция",
+    "date": "2026-11",
+    "level": "Международный",
+    "direction": "Английский язык",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 0,
+      "Участник": 0,
+      "Лауреат": 1,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_b5ad9bee3ec9e33522e9c6c6bfb425ec",
+    "name": "Городская олимпиада по скоростному программированию",
+    "date": "2026-11",
+    "level": "Другое",
+    "direction": "Другое",
+    "participants_count": 3,
+    "it-cube_participants_count": 2,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 2,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_b31397f1c832711699f8e33c3183992f",
+    "name": "Всероссийская олимпиада школьников по физике (муниципальный этап)",
+    "date": "2026-11",
+    "level": "Муниципальный",
+    "direction": "Физика",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_ea93e0e7bc18fa7eb12559d75c1033e5",
+    "name": "Всероссийская олимпиада школьников по физической культуре (муниципальный этап)",
+    "date": "2026-11",
+    "level": "Муниципальный",
+    "direction": null,
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_a41f6f8805488a45e97be72591edb5a8",
+    "name": "Всероссийская рлимпиада школьников по литературе",
+    "date": "2026-11",
+    "level": "Муниципальный",
+    "direction": "Литература",
+    "participants_count": 4,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 4,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_97efac68f594fcbbad23e524f5162097",
+    "name": "Городской конкурс эссе, посвящённый Году единства народов России",
+    "date": "2026-11",
+    "level": "Муниципальный",
+    "direction": "Литература",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_e0367afb52a40bff9d81aea610bd98bb",
+    "name": "Всероссийская олимпиада школьников по литературе (муниципальный этап)",
+    "date": "2026-11",
+    "level": "Муниципальный",
+    "direction": "Литература",
+    "participants_count": 1,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 0,
+      "Призер": 1,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_39b182ade9789494c19508d12f67ef38",
+    "name": "Всероссийская олимпиада школьников по русскому языку (муниципальный этап)",
+    "date": "2026-11",
+    "level": "Муниципальный",
+    "direction": "Русский язык",
+    "participants_count": 13,
+    "it-cube_participants_count": 0,
+    "results": {
+      "Победитель": 2,
+      "Призер": 11,
+      "Участник": 0,
+      "Лауреат": 0,
+      "Финалист": 0,
+      "Другое": 0
+    },
+    "results_updated_at": null
+  },
+  {
+    "event_id": "evt_f71fe7b9d3f79efa46d44f9b5d6a0fbd",
     "name": "Робофинист. Интеллектуальное сумо 15х15: образовательные конструкторы",
     "date": "2027-03",
     "level": "Международный",
