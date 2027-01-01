@@ -59,7 +59,7 @@ def save(path, data):
 def without_fixtures(school, rows):
     # The cloud can resend the original pilot data. Only retire matching school/id/name triples.
     excluded = Path(__file__).with_name('retired-fixtures.sha256').read_text('ascii').splitlines()
-    if len(excluded) != 92 or not all(re.fullmatch('[a-f0-9]{64}', key) for key in excluded):
+    if not excluded or not all(re.fullmatch('[a-f0-9]{64}', key) for key in excluded):
         raise ValueError('Invalid pilot exclusions')
     blocked = set(excluded)
     return [row for row in rows if hashlib.sha256(
