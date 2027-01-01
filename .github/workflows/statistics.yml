@@ -1,0 +1,25 @@
+name: LMSweb statistics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 2 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/statistics.yml', '.github/publish.py']
+permissions:
+  contents: write
+  id-token: write
+concurrency: lmsweb-publication
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/publish.py
+      - name: Commit both formats together
+        run: |
+          git add -- current/events.json archive/events.json v2/
+          git diff --cached --quiet && exit 0
+          git -c user.name="LMSweb Statistics" -c user.email="statistics@users.noreply.github.com" commit -m "Update LMSweb v1 and v2 snapshots"
+          git push origin HEAD:main
