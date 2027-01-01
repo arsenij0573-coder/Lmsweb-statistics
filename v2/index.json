@@ -1,0 +1,10 @@
+{
+  "schema_version": 2,
+  "academic_year": "2026-2027",
+  "schools": {
+    "54a94640ad76b6d1": {
+      "current": "schools/54a94640ad76b6d1/current/events.json",
+      "archive": "schools/54a94640ad76b6d1/archive/events.json"
+    }
+  }
+}
