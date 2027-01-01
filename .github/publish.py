@@ -16,8 +16,18 @@ def fetch():
     req = Request(url, headers={'Authorization': 'Bearer ' + os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']})
     with urlopen(req, timeout=15) as response:
         token = json.load(response)['value']
-    with urlopen(Request(ENDPOINT, headers={'X-Workflow-Token': token}), timeout=40) as response:
-        return json.load(response)
+
+    def read(view):
+        headers = {'X-Workflow-Token': token, 'X-Statistics-View': view}
+        with urlopen(Request(ENDPOINT, headers=headers), timeout=40) as response:
+            return json.load(response)
+
+    schools = read('index')
+    if not isinstance(schools, list) or not schools or not all(
+            isinstance(k, str) and re.fullmatch('[a-f0-9]{16}', k) for k in schools):
+        raise ValueError('Invalid registry')
+    # Fetch each complete snapshot separately to stay under the function response limit.
+    return {school: read(school)[school] for school in schools}
 
 
 def combine(groups):

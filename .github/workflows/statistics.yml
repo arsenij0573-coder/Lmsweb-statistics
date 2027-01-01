@@ -2,7 +2,7 @@ name: LMSweb statistics
 on:
   workflow_dispatch:
   schedule:
-    - cron: '27 2 * * *'
+    - cron: '7,22,37,52 * * * *'
   push:
     branches: [main]
     paths: ['.github/workflows/statistics.yml', '.github/publish.py']
