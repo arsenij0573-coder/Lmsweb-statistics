@@ -1,4 +1,5 @@
 """Fetch only enabled school reports with a job-scoped OIDC token."""
+import hashlib
 import json
 import os
 import re
@@ -55,6 +56,16 @@ def save(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf8')
 
 
+def without_fixtures(school, rows):
+    # The cloud can resend the original pilot data. Only retire matching school/id/name triples.
+    excluded = Path(__file__).with_name('retired-fixtures.sha256').read_text('ascii').splitlines()
+    if len(excluded) != 92 or not all(re.fullmatch('[a-f0-9]{64}', key) for key in excluded):
+        raise ValueError('Invalid pilot exclusions')
+    blocked = set(excluded)
+    return [row for row in rows if hashlib.sha256(
+        (school + '|' + row['event_id'] + '|' + row['name']).encode()).hexdigest() not in blocked]
+
+
 def publish(reports):
     if not reports or not all(re.fullmatch('[a-f0-9]{16}', k) for k in reports):
         raise ValueError('Invalid registry')
@@ -65,6 +76,7 @@ def publish(reports):
         groups = {}
         for school, report in sorted(reports.items()):
             rows = report[group] if group == 'archive' or report['year'] == year else []
+            rows = without_fixtures(school, rows)
             groups[school] = rows
             path = f'schools/{school}/{group}/events.json'
             index['schools'].setdefault(school, {})[group] = path
