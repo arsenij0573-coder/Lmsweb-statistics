@@ -2,9 +2,17 @@
   "schema_version": 2,
   "academic_year": "2026-2027",
   "schools": {
+    "40c563148e229c6c": {
+      "current": "schools/40c563148e229c6c/current/events.json",
+      "archive": "schools/40c563148e229c6c/archive/events.json"
+    },
     "54a94640ad76b6d1": {
       "current": "schools/54a94640ad76b6d1/current/events.json",
       "archive": "schools/54a94640ad76b6d1/archive/events.json"
+    },
+    "67aa5e8766899b93": {
+      "current": "schools/67aa5e8766899b93/current/events.json",
+      "archive": "schools/67aa5e8766899b93/archive/events.json"
     }
   }
 }
